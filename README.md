@@ -1,3 +1,5 @@
+<img src="assets/banner.png" alt="Wasim Asghar: Robotics & Automation Engineer, learning AI and building with AI" width="100%">
+
 # Hi, I'm Wasim 
 
 Robotics & Automation Engineer (AGV/AMR) at **STILL Materials Handling UK**, based in Manchester.
