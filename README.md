@@ -32,4 +32,10 @@ I commission automated guided vehicles on customer sites. Alongside that I'm doi
 - **Learning AI:** LLM fundamentals, RAG and evals, and reading the code my AI agents write until I understand every part.
 - **Building with AI:** using what I learn on my own projects, one small build at a time.
 
+### Contribution activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wasg99/wasg99/output/snake-dark.svg">
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/wasg99/wasg99/output/snake.svg" width="100%">
+</picture>
+
 📫 [LinkedIn](https://www.linkedin.com/in/wasimasghar-eng)
