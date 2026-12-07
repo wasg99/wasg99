@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Wasim Asghar: Robotics & Automation Engineer, learning AI and building with AI" width="100%">
+<img src="assets/banner-animated.svg" alt="Animated banner: AGVs, robot arms, an LLM attention panel, an AI assistant and a PLC ladder in a warehouse" width="100%">
 
 # Hi, I'm Wasim 
 
