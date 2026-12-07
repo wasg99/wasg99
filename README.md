@@ -1,4 +1,4 @@
-# Hi, I'm Wasim 👋
+# Hi, I'm Wasim 
 
 Robotics & Automation Engineer (AGV/AMR) at **STILL Materials Handling UK**, based in Manchester.
 I commission automated guided vehicles on customer sites. Alongside that I'm doing two things with AI:
