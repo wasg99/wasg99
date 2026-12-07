@@ -3,8 +3,8 @@
 Robotics & Automation Engineer (AGV/AMR) at **STILL Materials Handling UK**, based in Manchester.
 I commission automated guided vehicles on customer sites. Alongside that I'm doing two things with AI:
 
-- 🧠 **Learning AI:** how LLMs, RAG, evals and machine learning actually work.
-- 🛠️ **Building with AI:** making real software with AI coding agents (Claude Code, Codex).
+- **Learning AI:** how LLMs, RAG, evals and machine learning actually work.
+- **Building with AI:** making real software with AI coding agents (Claude Code, Codex).
 
 ### What I work with
 - **Robotics & automation:** AGVs/AMRs, FANUC robots, Siemens TIA Portal & LOGO! PLCs, ROS, site commissioning
