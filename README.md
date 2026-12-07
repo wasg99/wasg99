@@ -1,4 +1,4 @@
-<img src="assets/banner-3d.webp" alt="Animated 3D banner: an AI brain sends signals to AMRs, robot arms, an FEA bullet-impact test, a CAD part and a PLC in a warehouse" width="100%">
+<img src="assets/banner-animated.svg" alt="Animated banner: AGVs, robot arms, an LLM attention panel, an AI assistant and a PLC ladder in a warehouse" width="100%">
 
 # Hi, I'm Wasim 
 
